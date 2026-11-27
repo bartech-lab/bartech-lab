@@ -28,7 +28,7 @@ A web app I built to be hard to test: [200+ cases](https://github.com/bartech-la
 
 ## Volunteering
 
-**[Tokens for Good](https://tokensforgood.ai/)**: research on nonprofits' measured impact, run on spare AI capacity. Gold contributor, second of 19 by contributions: 662 contributions, 100% acceptance (as of 2026-11-18).
+**[Tokens for Good](https://tokensforgood.ai/)**: research on nonprofits' measured impact, run on spare AI capacity. Gold contributor, second of 27 by contributions: 783 contributions, 100% acceptance (as of 2026-11-27).
 
 ## Contact
 
