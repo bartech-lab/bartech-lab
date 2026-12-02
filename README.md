@@ -2,12 +2,6 @@ Senior QA engineer in Warsaw. I design end-to-end test suites and the test infra
 
 [LinkedIn](https://www.linkedin.com/in/bkow/)
 
-## Open source
-
-- **OpenSSL** (Dec 2026): fixed the CMake package config, which gave builds a wrong include path when OpenSSL was found through a symlinked folder. [Merged commit](https://github.com/openssl/openssl/commit/6e40ec4312976a5a61edbf0c4b669e6d138e2aa5), issue [openssl/openssl#33012](https://github.com/openssl/openssl/issues/33012).
-- **Firefox** (Nov 2026): fixed a browser crash when a page and an extension read the same ARIA property, with a regression test. Merged by Mozilla for Firefox 163: [Mozilla bug 2090055](https://bugzilla.mozilla.org/show_bug.cgi?id=2090055). I found it while debugging a Playwright test that crashed on Firefox ([microsoft/playwright#43967](https://github.com/microsoft/playwright/issues/43967)). [Minimal reproduction](https://github.com/bartech-lab/firefox-aria-reflection-crash).
-- **Node.js** (Oct 2026): reported a heap buffer overflow in `fs.readFileSync` on short pipe reads, fixed by the Node.js team: [nodejs/node#66341](https://github.com/nodejs/node/issues/66341).
-
 ## Test engineering
 
 **[e2e-casebook](https://github.com/bartech-lab/e2e-casebook)** · [live demo](https://e2e-proving-ground.onrender.com)
@@ -28,6 +22,12 @@ A web app I built to be hard to test: [200+ cases](https://github.com/bartech-la
 **[qa-interview-bank](https://github.com/bartech-lab/qa-interview-bank)**: QA and test automation interview questions with answers, in one offline HTML page.
 
 **[dotfiles](https://github.com/bartech-lab/dotfiles)**: my macOS and Arch Linux setup, from one installer that is safe to re-run. It includes [a proxy](https://github.com/bartech-lab/dotfiles/blob/main/linux/bin/bonsai-cc-proxy.py) for a local LLM server (58 tests).
+
+## Open source
+
+- **OpenSSL** (Dec 2026): fixed the CMake package config, which gave builds a wrong include path when OpenSSL was found through a symlinked folder. [Merged commit](https://github.com/openssl/openssl/commit/6e40ec4312976a5a61edbf0c4b669e6d138e2aa5), issue [openssl/openssl#33012](https://github.com/openssl/openssl/issues/33012).
+- **Firefox** (Nov 2026): fixed a browser crash when a page and an extension read the same ARIA property, with a regression test. Merged by Mozilla for Firefox 163: [Mozilla bug 2090055](https://bugzilla.mozilla.org/show_bug.cgi?id=2090055). I found it while debugging a Playwright test that crashed on Firefox ([microsoft/playwright#43967](https://github.com/microsoft/playwright/issues/43967)). [Minimal reproduction](https://github.com/bartech-lab/firefox-aria-reflection-crash).
+- **Node.js** (Oct 2026): reported a heap buffer overflow in `fs.readFileSync` on short pipe reads, fixed by the Node.js team: [nodejs/node#66341](https://github.com/nodejs/node/issues/66341).
 
 ## Volunteering
 
