@@ -1,7 +1,5 @@
 Senior QA engineer in Warsaw. I design end-to-end test suites and the test infrastructure behind them, for web, mobile and APIs, in e-commerce, healthcare and SaaS. Mostly Playwright and TypeScript.
 
-[LinkedIn](https://www.linkedin.com/in/bkow/)
-
 ## Test engineering
 
 **[e2e-casebook](https://github.com/bartech-lab/e2e-casebook)** · [live demo](https://e2e-proving-ground.onrender.com)
