@@ -28,8 +28,8 @@ A web app I built to be hard to test: [200+ cases](https://github.com/bartech-la
 
 ## Open source
 
-- **Firefox** (Nov 2026): fixed a browser crash when a page and an extension read the same ARIA property, with a regression test. Merged by Mozilla for Firefox 163: [Mozilla bug 2090055](https://bugzilla.mozilla.org/show_bug.cgi?id=2090055). I found it while debugging a Playwright test that crashed on Firefox ([microsoft/playwright#43967](https://github.com/microsoft/playwright/issues/43967)).
 - **OpenSSL** (Dec 2026): fixed the CMake package config, which gave builds a wrong include path when OpenSSL was found through a symlinked folder. [Merged commit](https://github.com/openssl/openssl/commit/6e40ec4312976a5a61edbf0c4b669e6d138e2aa5), issue [openssl/openssl#33012](https://github.com/openssl/openssl/issues/33012).
+- **Firefox** (Nov 2026): fixed a browser crash when a page and an extension read the same ARIA property, with a regression test. Merged by Mozilla for Firefox 163: [Mozilla bug 2090055](https://bugzilla.mozilla.org/show_bug.cgi?id=2090055). I found it while debugging a Playwright test that crashed on Firefox ([microsoft/playwright#43967](https://github.com/microsoft/playwright/issues/43967)).
 - **Node.js** (Oct 2026): reported a heap buffer overflow in `fs.readFileSync` on short pipe reads, fixed by the Node.js team: [nodejs/node#66341](https://github.com/nodejs/node/issues/66341).
 
 ## Volunteering
